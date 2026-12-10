@@ -45,7 +45,7 @@ jQuery(document).ready(function($) {
 	
 	
 	// Load Flexslider
-    $(".flexslider").flexslider({
+    if ( $.fn.flexslider ) $(".flexslider").flexslider({
         animation: "slide",
         controlNav: false,
         prevText: "Previous",
@@ -55,7 +55,7 @@ jQuery(document).ready(function($) {
 
         
     // Add custom audio player
-	$('#audio-player').mediaelementplayer({
+	if ( $.fn.mediaelementplayer ) $('#audio-player').mediaelementplayer({
 	    alwaysShowControls: true,
 	    features: ['playpause','progress','volume'],
 	    audioVolume: 'horizontal',
