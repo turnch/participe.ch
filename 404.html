@@ -35,87 +35,39 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	</head>
 
 	<body class="error404 wp-theme-steph single single-post">
+<script>
+/* Alte Links von participe.ch/ventures/... auf /explorations/... umleiten */
+(function () {
+	var p = location.pathname;
+	if (p === '/ventures' || p.indexOf('/ventures/') === 0) {
+		location.replace('/explorations' + p.slice('/ventures'.length) + location.search + location.hash);
+	}
+})();
+</script>
+
 <div class="wrapper section medium-padding">
 
 	<div class="section-inner">
 
-		<div class="content fleft">
-		
-			<div class="post">
-			
-				<div class="post-header">
-				        
-		        	<h2 class="post-title">Error 404</h2>
-		        	
-		        </div>
-			                                                	            
-		        <div class="post-content">
-		        	            
-		            <p>It seems like you have tried to open a page that doesn't exist. It could have been deleted, moved, or it never existed at all. You are welcome to search for what you are looking for with the form below.</p>
-		            
-		            <form method="get" class="searchform" action="/explorations/">
-	<input type="search" value="" placeholder="Search form" name="s" class="s"> 
-	<input type="submit" class="searchsubmit" value="Search">
-</form>		            
-		        </div> <!-- /post-content -->
-		        
-			</div> <!-- /post -->
-		
-		</div> <!-- /content -->
-		
-				
-	<div class="sidebar fright" role="complementary">
-	
-		<div id="search" class="widget widget_search">
-		
-			<div class="widget-content">
-			
-	            <form method="get" class="searchform" action="/explorations/">
-	<input type="search" value="" placeholder="Search form" name="s" class="s"> 
-	<input type="submit" class="searchsubmit" value="Search">
-</form>	            
-			</div>
-			
-	    </div> <!-- /widget_search -->
-	    
-	    <div class="widget widget_recent_entries">
-	    
-	        <div class="widget-content">
-	        
-	            <h3 class="widget-title">Latest posts</h3>
-	            
-	            <ul>
-					<li><a href="/explorations/2017/10/stephan-urech/" title=""></a> </li> <li><a href="/explorations/2016/05/light-videoshow-chor-kultur-und-volk/" title="Light- and videoshow to stage Chor Kultur und Volk">Light- and videoshow to stage Chor Kultur und Volk</a> </li> <li><a href="/explorations/2015/11/remixing-the-museum-fur-kommunikation/" title="ON/OFF - Remixing the Museum für Kommunikation">ON/OFF - Remixing the Museum für Kommunikation</a> </li> <li><a href="/explorations/2015/09/nucleus-basel/" title="Nucleus - Lightshow">Nucleus - Lightshow</a> </li> <li><a href="/explorations/2012/01/process-in-motion/" title="Process in motion">Process in motion</a> </li> 				</ul>
-				
-			</div>
-			
-			<div class="clear"></div>
-			
-		</div> <!-- /widget_recent_entries -->
-		
-		<div class="widget widget_text">
-	    
-	        <div class="widget-content">
-	        
-	        	<h3 class="widget-title">Text widget</h3>
-	        
-	        	<div class="textwidget">
-	        	
-	        		<p>These widgets are displayed because you haven't added any widgets of your own yet. You can do so at Appearance &gt; Widgets in the WordPress settings.</p>
-				
-				</div>	
-				
-			</div>
-			
-			<div class="clear"></div>
-			
-		</div> <!-- /widget_recent_entries -->
-								
-	</div> <!-- /sidebar -->
+		<div class="content">
 
-		
+			<div class="post">
+
+				<div class="post-header">
+					<h2 class="post-title">Page not found</h2>
+				</div>
+
+				<div class="post-content">
+					<p>This page doesn't exist (anymore). It may have been moved or deleted.</p>
+					<p><a href="/explorations/">← Back to all explorations</a></p>
+				</div> <!-- /post-content -->
+
+			</div> <!-- /post -->
+
+		</div> <!-- /content -->
+
 		<div class="clear"></div>
-		
+
 	</div> <!-- /section-inner -->
 
 </div> <!-- /wrapper -->
